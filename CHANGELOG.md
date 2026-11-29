@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-29
+
+### 11:53:34Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` (IPv4).
+- [bunny.net](./bunny.net/CHANGELOG.md): Removed `64.185.234.114/32` (IPv4).
+
 ## 2026-11-27
 
 ### 12:14:15Z

@@ -3,7 +3,7 @@
   "categories": {
     "amazon": {
       "counts": {
-        "ipv4": 6120,
+        "ipv4": 6121,
         "ipv6": 3287
       },
       "ipv4": [
@@ -35,6 +35,7 @@
         "1.178.64.0/24",
         "1.178.65.0/24",
         "1.178.72.0/21",
+        "1.178.86.0/24",
         "1.178.88.0/24",
         "1.178.89.0/24",
         "1.178.90.0/24",
@@ -10652,7 +10653,7 @@
     },
     "ec2": {
       "counts": {
-        "ipv4": 1910,
+        "ipv4": 1911,
         "ipv6": 2588
       },
       "ipv4": [
@@ -10683,6 +10684,7 @@
         "1.178.31.0/24",
         "1.178.64.0/24",
         "1.178.65.0/24",
+        "1.178.86.0/24",
         "1.178.88.0/24",
         "1.178.89.0/24",
         "1.178.90.0/24",
@@ -18317,12 +18319,12 @@
   },
   "display_name": "Amazon AWS",
   "documentation_url": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html",
-  "first_observed_at": "2026-11-26T12:28:23+00:00",
-  "generated_at": "2026-11-26T12:28:23+00:00",
-  "normalized_data_sha256": "2e2442523c9168b49e0e1c1bdb3400d8940c63b8ad99fd6aa144f8382be36305",
+  "first_observed_at": "2026-11-29T11:53:34+00:00",
+  "generated_at": "2026-11-29T11:53:34+00:00",
+  "normalized_data_sha256": "acec245c170cf586f656ec8a61fc87d1590778adbe0d7df78f99cf89c74fbb09",
   "provider": {
     "counts": {
-      "ipv4": 7966,
+      "ipv4": 7967,
       "ipv6": 3535
     },
     "ipv4": [
@@ -18354,6 +18356,7 @@
       "1.178.64.0/24",
       "1.178.65.0/24",
       "1.178.72.0/21",
+      "1.178.86.0/24",
       "1.178.88.0/24",
       "1.178.89.0/24",
       "1.178.90.0/24",
@@ -29841,7 +29844,7 @@
   },
   "provider_id": "amazonaws.com",
   "schema_version": "v1",
-  "source_body_sha256": "5cf4aab15227f2764b6a2602350cd612e6e8bbccf033c5e91b95b7a0df05b3c7",
+  "source_body_sha256": "f6ca18f1447ee2f5cb0f166dabf8c6c2b214b69e6eed598d64983d13bc9da33d",
   "source_urls": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
