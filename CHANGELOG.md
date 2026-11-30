@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30
+
+### 13:34:37Z
+
+- [bunny.net](./bunny.net/CHANGELOG.md): Added `64.185.234.114/32` (IPv4).
+- [bunny.net](./bunny.net/CHANGELOG.md): Added `2400:52e0:1e00:2::1203:1/128` (IPv6).
+- [digitalocean.com](./digitalocean.com/CHANGELOG.md): Added `201.79.160.0/22` (IPv4).
+
 ## 2026-11-29
 
 ### 11:53:34Z
