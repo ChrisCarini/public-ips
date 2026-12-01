@@ -1,5 +1,23 @@
 # Changelog - amazonaws.com
 
+## 2026-12-01
+
+### 20:59:00Z
+
+- Removed `1.178.86.0/24` from `amazon` (IPv4).
+- Added `3.43.80.0/25` to `codebuild` (IPv4).
+- Removed `1.178.86.0/24` from `ec2` (IPv4).
+- Added `13.185.168.0/23` to `efs` (IPv4).
+- Added `13.197.174.0/23` to `efs` (IPv4).
+- Added `32.202.232.0/23` to `efs` (IPv4).
+- Added `32.202.234.0/23` to `efs` (IPv4).
+- Added `13.185.168.0/23` (IPv4).
+- Added `13.197.174.0/23` (IPv4).
+- Added `3.43.80.0/25` (IPv4).
+- Added `32.202.232.0/23` (IPv4).
+- Added `32.202.234.0/23` (IPv4).
+- Removed `1.178.86.0/24` (IPv4).
+
 ## 2026-11-29
 
 ### 11:53:34Z
