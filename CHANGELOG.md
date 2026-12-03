@@ -1,5 +1,74 @@
 # Changelog
 
+## 2026-12-03
+
+### 02:10:45Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.4.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.161.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.19.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.197.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.235.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.97.65.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.97.82.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.101.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.207.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.226.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.52.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.68.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.103.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.164.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.194.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.212.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.32.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.9.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.40.10.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.40.146.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.41.22.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.41.224.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.42.16.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.43.10.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.43.131.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.44.158.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.44.196.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.45.4.0/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `5.60.33.128/25` to `codebuild` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.4.0/23` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.4.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.161.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.19.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.197.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.96.235.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.97.65.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.97.82.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.101.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.207.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.226.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.52.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.98.68.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.103.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.164.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.194.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.212.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.32.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `18.99.9.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.40.10.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.40.146.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.41.22.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.41.224.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.42.16.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.43.10.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.43.131.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.44.158.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.44.196.128/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `3.45.4.0/25` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `5.60.33.128/25` (IPv4).
+- [vultr.com](./vultr.com/CHANGELOG.md): Added `64.177.224.0/20` (IPv4).
+- [vultr.com](./vultr.com/CHANGELOG.md): Added `64.177.240.0/20` (IPv4).
+
 ## 2026-12-01
 
 ### 20:59:00Z

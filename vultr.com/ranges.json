@@ -3,12 +3,12 @@
   "categories": {},
   "display_name": "Vultr",
   "documentation_url": "https://docs.vultr.com/vultr-ip-space",
-  "first_observed_at": "2026-11-26T12:28:23+00:00",
-  "generated_at": "2026-11-26T12:28:23+00:00",
-  "normalized_data_sha256": "9eaeeae5b689c06938f0d15bc8c204f33a135e613085313c46704f3199680027",
+  "first_observed_at": "2026-12-03T02:10:45+00:00",
+  "generated_at": "2026-12-03T02:10:45+00:00",
+  "normalized_data_sha256": "4e84134b707395199e6e11c38a5659dd6f7cb6afb3367625cb6011e8eee9b1c2",
   "provider": {
     "counts": {
-      "ipv4": 442,
+      "ipv4": 444,
       "ipv6": 52
     },
     "ipv4": [
@@ -127,6 +127,8 @@
       "64.177.80.0/20",
       "64.177.96.0/20",
       "64.177.112.0/20",
+      "64.177.224.0/20",
+      "64.177.240.0/20",
       "64.237.32.0/19",
       "65.20.64.0/19",
       "65.20.96.0/20",
@@ -520,7 +522,7 @@
   },
   "provider_id": "vultr.com",
   "schema_version": "v1",
-  "source_body_sha256": "24d56975f5d9d2e95cbd01e2ef2656e36b06864a02a60a2212c3fef196f5c205",
+  "source_body_sha256": "88652b79cdf1bc36c98da75742dc0a1acc019de78341f82e569ed6b2813d173f",
   "source_urls": [
     "https://geofeed.constant.com/?text"
   ],
