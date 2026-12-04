@@ -1,5 +1,39 @@
 # Changelog
 
+## 2026-12-04
+
+### 04:13:12Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.233.42.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.100.0/22` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.104.0/22` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.108.0/22` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.96.0/22` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c807::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c808::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.100.0/22` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.104.0/22` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.108.0/22` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.96.0/22` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c807::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c808::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.100.0/22` to `s3` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.104.0/22` to `s3` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.108.0/22` to `s3` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.96.0/22` to `s3` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.233.42.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.100.0/22` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.104.0/22` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.108.0/22` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.21.96.0/22` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c807::/48` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c808::/48` (IPv6).
+- [bunny.net](./bunny.net/CHANGELOG.md): Removed `103.60.15.168/32` (IPv4).
+- [openai.com](./openai.com/CHANGELOG.md): Removed `135.222.99.32/28` (IPv4).
+
 ## 2026-12-03
 
 ### 02:10:45Z
