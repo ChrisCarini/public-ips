@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-12-07
+
+### 13:18:40Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.6.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.7.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c009::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00a::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00b::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.6.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.7.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c009::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00a::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00b::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.6.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.7.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c009::/48` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00a::/48` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00b::/48` (IPv6).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.139.169/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.139.171/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.82/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `2a09:bac2:d5a0::/45` (IPv6).
+- [apple.com](./apple.com/CHANGELOG.md): Added `2a09:bac3:d5a0::/45` (IPv6).
+
 ## 2026-12-05
 
 ### 11:54:13Z
