@@ -3,12 +3,12 @@
   "categories": {},
   "display_name": "Bunny.net CDN",
   "documentation_url": "https://bunny.net/docs/cdn/connectivity",
-  "first_observed_at": "2026-12-05T11:54:13+00:00",
-  "generated_at": "2026-12-05T11:54:13+00:00",
-  "normalized_data_sha256": "e905aad920dd641e3f3d4cad87a2d68945898b03ede5c37c2ed25a4661b4472c",
+  "first_observed_at": "2026-12-08T14:21:33+00:00",
+  "generated_at": "2026-12-08T14:21:33+00:00",
+  "normalized_data_sha256": "fcd0f1793d1b270bc92d46838c70b69e3285da401f354ffe22b19be18bf33873",
   "provider": {
     "counts": {
-      "ipv4": 606,
+      "ipv4": 603,
       "ipv6": 350
     },
     "ipv4": [
@@ -103,9 +103,6 @@
       "79.127.134.231/32",
       "79.127.134.234/32",
       "79.127.134.235/32",
-      "79.127.165.46/32",
-      "79.127.165.47/32",
-      "79.127.165.48/32",
       "79.127.165.49/32",
       "79.127.165.50/32",
       "79.127.165.51/32",
@@ -982,7 +979,7 @@
   },
   "provider_id": "bunny.net",
   "schema_version": "v1",
-  "source_body_sha256": "bfd6a7a09e38afeb154255943a4966663143d65f942550c565330e499a751e8d",
+  "source_body_sha256": "cea6ab08dd4ebd8ad333296f6735a5200c4c1fe2eef0e1e5b3a5efdc727761e1",
   "source_urls": [
     "https://api.bunny.net/system/edgeserverlist",
     "https://api.bunny.net/system/edgeserverlist/ipv6"

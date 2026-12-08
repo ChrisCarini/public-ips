@@ -1,5 +1,43 @@
 # Changelog - amazonaws.com
 
+## 2026-12-08
+
+### 14:21:33Z
+
+- Added `16.174.214.0/23` to `amazon` (IPv4).
+- Added `32.202.236.0/23` to `amazon` (IPv4).
+- Added `51.0.248.0/31` to `amazon` (IPv4).
+- Added `64.190.112.0/24` to `amazon` (IPv4).
+- Removed `16.21.100.0/22` from `amazon` (IPv4).
+- Removed `16.21.104.0/22` from `amazon` (IPv4).
+- Removed `16.21.108.0/22` from `amazon` (IPv4).
+- Removed `16.21.96.0/22` from `amazon` (IPv4).
+- Removed `51.0.248.0/24` from `amazon` (IPv4).
+- Added `2600:f0fb:c00c::/48` to `amazon` (IPv6).
+- Added `2620:107:4000:8c00::/56` to `amazon` (IPv6).
+- Added `64.190.112.0/24` to `ec2` (IPv4).
+- Removed `16.21.100.0/22` from `ec2` (IPv4).
+- Removed `16.21.104.0/22` from `ec2` (IPv4).
+- Removed `16.21.108.0/22` from `ec2` (IPv4).
+- Removed `16.21.96.0/22` from `ec2` (IPv4).
+- Removed `51.0.248.0/24` from `ec2` (IPv4).
+- Added `2600:f0fb:c00c::/48` to `ec2` (IPv6).
+- Removed `16.21.100.0/22` from `s3` (IPv4).
+- Removed `16.21.104.0/22` from `s3` (IPv4).
+- Removed `16.21.108.0/22` from `s3` (IPv4).
+- Removed `16.21.96.0/22` from `s3` (IPv4).
+- Added `16.174.214.0/23` (IPv4).
+- Added `32.202.236.0/23` (IPv4).
+- Added `51.0.248.0/31` (IPv4).
+- Added `64.190.112.0/24` (IPv4).
+- Removed `16.21.100.0/22` (IPv4).
+- Removed `16.21.104.0/22` (IPv4).
+- Removed `16.21.108.0/22` (IPv4).
+- Removed `16.21.96.0/22` (IPv4).
+- Removed `51.0.248.0/24` (IPv4).
+- Added `2600:f0fb:c00c::/48` (IPv6).
+- Added `2620:107:4000:8c00::/56` (IPv6).
+
 ## 2026-12-07
 
 ### 13:18:40Z
