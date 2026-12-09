@@ -1,5 +1,50 @@
 # Changelog
 
+## 2026-12-09
+
+### 16:38:02Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.167.24/31` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.64/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.65/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.66/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.67/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.27.196.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.27.198.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.8.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00d::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.8.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00d::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.167.24/31` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.64/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.65/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.66/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.67/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.27.196.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.27.198.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `40.163.8.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c00d::/48` (IPv6).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.183.175.0/24` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.183.176.0/24` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.183.177.0/24` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.184.174.0/24` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.184.175.0/24` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.184.176.0/24` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.4.196.0/22` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.4.200.0/21` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.4.224.0/19` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.5.0.0/20` to `google_cloud` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.183.175.0/24` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.183.176.0/24` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.183.177.0/24` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.184.174.0/24` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.184.175.0/24` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.184.176.0/24` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.4.196.0/22` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.4.200.0/21` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.4.224.0/19` (IPv4).
+- [cloud.google.com](./cloud.google.com/CHANGELOG.md): Added `34.5.0.0/20` (IPv4).
+
 ## 2026-12-08
 
 ### 14:21:33Z
