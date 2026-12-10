@@ -1,5 +1,124 @@
 # Changelog
 
+## 2026-12-10
+
+### 18:04:41Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.167.26/31` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.2/31` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c80a::/48` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2606:7b40:1a3f:4000::/60` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c80a::/48` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2606:7b40:1a3f:4000::/60` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.167.26/31` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.2/31` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2600:f0fb:c80a::/48` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2606:7b40:1a3f:4000::/60` (IPv6).
+- [anthropic.com](./anthropic.com/CHANGELOG.md): Added `153.61.208.192/27` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.42.64/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.144/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.160/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.176/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.213.77.160/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.208.91.0/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.144/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.160/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.176/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.192/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.208/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.192/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.208/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.80/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `74.161.57.176/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.100.0/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.28.112/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.16/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.32/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.83.0/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.42.64/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.144/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.160/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.176/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.213.77.160/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.208.91.0/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.144/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.160/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.176/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.192/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.208/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.192/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.208/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.80/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `74.161.57.176/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.100.0/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.28.112/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.16/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.32/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.83.0/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.42.64/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.144/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.160/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.176/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.213.77.160/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.208.91.0/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.144/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.160/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.176/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.192/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.208/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.192/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.208/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.80/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `74.161.57.176/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.100.0/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.28.112/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.16/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.32/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.83.0/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.42.64/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.144/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.160/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.176/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.213.77.160/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.208.91.0/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.144/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.160/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.176/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.192/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.208/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.192/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.208/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.80/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `74.161.57.176/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.100.0/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.28.112/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.16/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.32/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.83.0/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.42.64/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.144/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.160/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.112.58.176/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.213.77.160/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.208.91.0/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.144/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.160/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.176/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.192/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `20.215.35.208/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.192/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.208/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.232.238.80/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `74.161.57.176/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.100.0/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.28.112/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.16/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.30.32/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.235.83.0/28` (IPv4).
+
 ## 2026-12-09
 
 ### 16:38:02Z

@@ -3,12 +3,12 @@
   "categories": {},
   "display_name": "Anthropic",
   "documentation_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
-  "first_observed_at": "2026-10-21T08:32:47+00:00",
-  "generated_at": "2026-10-21T08:32:47+00:00",
-  "normalized_data_sha256": "7531c74bf1883150386bcd03eb0727ba67cfeb65f31057634b65f7ec0de0d47d",
+  "first_observed_at": "2026-12-10T18:04:41+00:00",
+  "generated_at": "2026-12-10T18:04:41+00:00",
+  "normalized_data_sha256": "d0d95b0edc5f542980f63a5537a02dbe8a0e5821f7bda0e1f58646a1bd3379c8",
   "provider": {
     "counts": {
-      "ipv4": 14,
+      "ipv4": 15,
       "ipv6": 0
     },
     "ipv4": [
@@ -25,6 +25,7 @@
       "34.186.252.4/32",
       "136.79.143.251/32",
       "136.83.20.215/32",
+      "153.61.208.192/27",
       "216.73.216.0/22"
     ],
     "ipv6": [],
@@ -39,7 +40,7 @@
   },
   "provider_id": "anthropic.com",
   "schema_version": "v1",
-  "source_body_sha256": "23f7ee173b65468f60592dc502364eb11c2a12d789d415e4655cf5c409550bce",
+  "source_body_sha256": "7cb4eecbe4a5ee67b841c373ee70bed3d85c122e350d7fa8d3941313c36b430b",
   "source_urls": [
     "https://claude.com/crawling/bots.json"
   ],

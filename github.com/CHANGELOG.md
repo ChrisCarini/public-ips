@@ -1,5 +1,110 @@
 # Changelog - github.com
 
+## 2026-12-10
+
+### 18:04:41Z
+
+- Added `134.112.42.64/28` to `copilot` (IPv4).
+- Added `134.112.58.144/28` to `copilot` (IPv4).
+- Added `134.112.58.160/28` to `copilot` (IPv4).
+- Added `134.112.58.176/28` to `copilot` (IPv4).
+- Added `172.213.77.160/28` to `copilot` (IPv4).
+- Added `20.208.91.0/28` to `copilot` (IPv4).
+- Added `20.215.35.144/28` to `copilot` (IPv4).
+- Added `20.215.35.160/28` to `copilot` (IPv4).
+- Added `20.215.35.176/28` to `copilot` (IPv4).
+- Added `20.215.35.192/28` to `copilot` (IPv4).
+- Added `20.215.35.208/28` to `copilot` (IPv4).
+- Added `4.232.238.192/28` to `copilot` (IPv4).
+- Added `4.232.238.208/28` to `copilot` (IPv4).
+- Added `4.232.238.80/28` to `copilot` (IPv4).
+- Added `74.161.57.176/28` to `copilot` (IPv4).
+- Added `9.235.100.0/28` to `copilot` (IPv4).
+- Added `9.235.28.112/28` to `copilot` (IPv4).
+- Added `9.235.30.16/28` to `copilot` (IPv4).
+- Added `9.235.30.32/28` to `copilot` (IPv4).
+- Added `9.235.83.0/28` to `copilot` (IPv4).
+- Added `134.112.42.64/28` to `git` (IPv4).
+- Added `134.112.58.144/28` to `git` (IPv4).
+- Added `134.112.58.160/28` to `git` (IPv4).
+- Added `134.112.58.176/28` to `git` (IPv4).
+- Added `172.213.77.160/28` to `git` (IPv4).
+- Added `20.208.91.0/28` to `git` (IPv4).
+- Added `20.215.35.144/28` to `git` (IPv4).
+- Added `20.215.35.160/28` to `git` (IPv4).
+- Added `20.215.35.176/28` to `git` (IPv4).
+- Added `20.215.35.192/28` to `git` (IPv4).
+- Added `20.215.35.208/28` to `git` (IPv4).
+- Added `4.232.238.192/28` to `git` (IPv4).
+- Added `4.232.238.208/28` to `git` (IPv4).
+- Added `4.232.238.80/28` to `git` (IPv4).
+- Added `74.161.57.176/28` to `git` (IPv4).
+- Added `9.235.100.0/28` to `git` (IPv4).
+- Added `9.235.28.112/28` to `git` (IPv4).
+- Added `9.235.30.16/28` to `git` (IPv4).
+- Added `9.235.30.32/28` to `git` (IPv4).
+- Added `9.235.83.0/28` to `git` (IPv4).
+- Added `134.112.42.64/28` to `shared_ingress` (IPv4).
+- Added `134.112.58.144/28` to `shared_ingress` (IPv4).
+- Added `134.112.58.160/28` to `shared_ingress` (IPv4).
+- Added `134.112.58.176/28` to `shared_ingress` (IPv4).
+- Added `172.213.77.160/28` to `shared_ingress` (IPv4).
+- Added `20.208.91.0/28` to `shared_ingress` (IPv4).
+- Added `20.215.35.144/28` to `shared_ingress` (IPv4).
+- Added `20.215.35.160/28` to `shared_ingress` (IPv4).
+- Added `20.215.35.176/28` to `shared_ingress` (IPv4).
+- Added `20.215.35.192/28` to `shared_ingress` (IPv4).
+- Added `20.215.35.208/28` to `shared_ingress` (IPv4).
+- Added `4.232.238.192/28` to `shared_ingress` (IPv4).
+- Added `4.232.238.208/28` to `shared_ingress` (IPv4).
+- Added `4.232.238.80/28` to `shared_ingress` (IPv4).
+- Added `74.161.57.176/28` to `shared_ingress` (IPv4).
+- Added `9.235.100.0/28` to `shared_ingress` (IPv4).
+- Added `9.235.28.112/28` to `shared_ingress` (IPv4).
+- Added `9.235.30.16/28` to `shared_ingress` (IPv4).
+- Added `9.235.30.32/28` to `shared_ingress` (IPv4).
+- Added `9.235.83.0/28` to `shared_ingress` (IPv4).
+- Added `134.112.42.64/28` to `web` (IPv4).
+- Added `134.112.58.144/28` to `web` (IPv4).
+- Added `134.112.58.160/28` to `web` (IPv4).
+- Added `134.112.58.176/28` to `web` (IPv4).
+- Added `172.213.77.160/28` to `web` (IPv4).
+- Added `20.208.91.0/28` to `web` (IPv4).
+- Added `20.215.35.144/28` to `web` (IPv4).
+- Added `20.215.35.160/28` to `web` (IPv4).
+- Added `20.215.35.176/28` to `web` (IPv4).
+- Added `20.215.35.192/28` to `web` (IPv4).
+- Added `20.215.35.208/28` to `web` (IPv4).
+- Added `4.232.238.192/28` to `web` (IPv4).
+- Added `4.232.238.208/28` to `web` (IPv4).
+- Added `4.232.238.80/28` to `web` (IPv4).
+- Added `74.161.57.176/28` to `web` (IPv4).
+- Added `9.235.100.0/28` to `web` (IPv4).
+- Added `9.235.28.112/28` to `web` (IPv4).
+- Added `9.235.30.16/28` to `web` (IPv4).
+- Added `9.235.30.32/28` to `web` (IPv4).
+- Added `9.235.83.0/28` to `web` (IPv4).
+- Added `134.112.42.64/28` (IPv4).
+- Added `134.112.58.144/28` (IPv4).
+- Added `134.112.58.160/28` (IPv4).
+- Added `134.112.58.176/28` (IPv4).
+- Added `172.213.77.160/28` (IPv4).
+- Added `20.208.91.0/28` (IPv4).
+- Added `20.215.35.144/28` (IPv4).
+- Added `20.215.35.160/28` (IPv4).
+- Added `20.215.35.176/28` (IPv4).
+- Added `20.215.35.192/28` (IPv4).
+- Added `20.215.35.208/28` (IPv4).
+- Added `4.232.238.192/28` (IPv4).
+- Added `4.232.238.208/28` (IPv4).
+- Added `4.232.238.80/28` (IPv4).
+- Added `74.161.57.176/28` (IPv4).
+- Added `9.235.100.0/28` (IPv4).
+- Added `9.235.28.112/28` (IPv4).
+- Added `9.235.30.16/28` (IPv4).
+- Added `9.235.30.32/28` (IPv4).
+- Added `9.235.83.0/28` (IPv4).
+
 ## 2026-11-20
 
 ### 11:35:26Z
