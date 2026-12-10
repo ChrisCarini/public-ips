@@ -1,5 +1,23 @@
 # Changelog - amazonaws.com
 
+## 2026-12-10
+
+### 18:04:41Z
+
+- Added `1.178.86.0/24` to `amazon` (IPv4).
+- Added `15.248.167.26/31` to `amazon` (IPv4).
+- Added `15.248.192.2/31` to `amazon` (IPv4).
+- Added `2600:f0fb:c80a::/48` to `amazon` (IPv6).
+- Added `2606:7b40:1a3f:4000::/60` to `amazon` (IPv6).
+- Added `1.178.86.0/24` to `ec2` (IPv4).
+- Added `2600:f0fb:c80a::/48` to `ec2` (IPv6).
+- Added `2606:7b40:1a3f:4000::/60` to `ec2` (IPv6).
+- Added `1.178.86.0/24` (IPv4).
+- Added `15.248.167.26/31` (IPv4).
+- Added `15.248.192.2/31` (IPv4).
+- Added `2600:f0fb:c80a::/48` (IPv6).
+- Added `2606:7b40:1a3f:4000::/60` (IPv6).
+
 ## 2026-12-09
 
 ### 16:38:02Z
