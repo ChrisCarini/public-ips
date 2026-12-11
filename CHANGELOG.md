@@ -1,5 +1,79 @@
 # Changelog
 
+## 2026-12-11
+
+### 19:28:59Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.68/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.69/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.70/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.71/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.72/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.73/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.74/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.75/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.76/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.77/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.78/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.79/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.80/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.81/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.82/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.83/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.27.202.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `107.176.0.0/15` from `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2606:7b40:1a46:4340::/60` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `107.176.0.0/15` from `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2606:7b40:1a46:4340::/60` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.72.48.0/22` to `efs` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.72.52.0/22` to `efs` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.68/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.69/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.70/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.71/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.72/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.73/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.74/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.75/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.76/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.77/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.78/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.79/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.80/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.81/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.82/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.200.83/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.27.202.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.72.48.0/22` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.72.52.0/22` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `107.176.0.0/15` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2606:7b40:1a46:4340::/60` (IPv6).
+- [github.com](./github.com/CHANGELOG.md): Added `172.131.120.80/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.120.128/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.53.0/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.96.144/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.131.120.80/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.120.128/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.53.0/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.96.144/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.131.120.80/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.120.128/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.53.0/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.96.144/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.131.120.80/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.120.128/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.53.0/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.96.144/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.131.120.80/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.120.128/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.134.53.0/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.96.144/28` (IPv4).
+- [openai.com](./openai.com/CHANGELOG.md): Removed `20.195.206.240/28` (IPv4).
+- [openai.com](./openai.com/CHANGELOG.md): Removed `4.201.67.144/28` (IPv4).
+
 ## 2026-12-10
 
 ### 18:04:41Z

@@ -1,5 +1,30 @@
 # Changelog - github.com
 
+## 2026-12-11
+
+### 19:28:59Z
+
+- Added `172.131.120.80/28` to `copilot` (IPv4).
+- Added `172.134.120.128/28` to `copilot` (IPv4).
+- Added `172.134.53.0/28` to `copilot` (IPv4).
+- Added `172.170.96.144/28` to `copilot` (IPv4).
+- Added `172.131.120.80/28` to `git` (IPv4).
+- Added `172.134.120.128/28` to `git` (IPv4).
+- Added `172.134.53.0/28` to `git` (IPv4).
+- Added `172.170.96.144/28` to `git` (IPv4).
+- Added `172.131.120.80/28` to `shared_ingress` (IPv4).
+- Added `172.134.120.128/28` to `shared_ingress` (IPv4).
+- Added `172.134.53.0/28` to `shared_ingress` (IPv4).
+- Added `172.170.96.144/28` to `shared_ingress` (IPv4).
+- Added `172.131.120.80/28` to `web` (IPv4).
+- Added `172.134.120.128/28` to `web` (IPv4).
+- Added `172.134.53.0/28` to `web` (IPv4).
+- Added `172.170.96.144/28` to `web` (IPv4).
+- Added `172.131.120.80/28` (IPv4).
+- Added `172.134.120.128/28` (IPv4).
+- Added `172.134.53.0/28` (IPv4).
+- Added `172.170.96.144/28` (IPv4).
+
 ## 2026-12-10
 
 ### 18:04:41Z
