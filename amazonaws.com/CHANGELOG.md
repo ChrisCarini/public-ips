@@ -1,5 +1,57 @@
 # Changelog - amazonaws.com
 
+## 2026-12-11
+
+### 19:28:59Z
+
+- Added `15.248.200.68/32` to `amazon` (IPv4).
+- Added `15.248.200.69/32` to `amazon` (IPv4).
+- Added `15.248.200.70/32` to `amazon` (IPv4).
+- Added `15.248.200.71/32` to `amazon` (IPv4).
+- Added `15.248.200.72/32` to `amazon` (IPv4).
+- Added `15.248.200.73/32` to `amazon` (IPv4).
+- Added `15.248.200.74/32` to `amazon` (IPv4).
+- Added `15.248.200.75/32` to `amazon` (IPv4).
+- Added `15.248.200.76/32` to `amazon` (IPv4).
+- Added `15.248.200.77/32` to `amazon` (IPv4).
+- Added `15.248.200.78/32` to `amazon` (IPv4).
+- Added `15.248.200.79/32` to `amazon` (IPv4).
+- Added `15.248.200.80/32` to `amazon` (IPv4).
+- Added `15.248.200.81/32` to `amazon` (IPv4).
+- Added `15.248.200.82/32` to `amazon` (IPv4).
+- Added `15.248.200.83/32` to `amazon` (IPv4).
+- Added `16.27.202.0/23` to `amazon` (IPv4).
+- Removed `1.178.86.0/24` from `amazon` (IPv4).
+- Removed `107.176.0.0/15` from `amazon` (IPv4).
+- Added `2606:7b40:1a46:4340::/60` to `amazon` (IPv6).
+- Removed `1.178.86.0/24` from `ec2` (IPv4).
+- Removed `107.176.0.0/15` from `ec2` (IPv4).
+- Added `2606:7b40:1a46:4340::/60` to `ec2` (IPv6).
+- Added `51.72.48.0/22` to `efs` (IPv4).
+- Added `51.72.52.0/22` to `efs` (IPv4).
+- Added `15.248.200.68/32` (IPv4).
+- Added `15.248.200.69/32` (IPv4).
+- Added `15.248.200.70/32` (IPv4).
+- Added `15.248.200.71/32` (IPv4).
+- Added `15.248.200.72/32` (IPv4).
+- Added `15.248.200.73/32` (IPv4).
+- Added `15.248.200.74/32` (IPv4).
+- Added `15.248.200.75/32` (IPv4).
+- Added `15.248.200.76/32` (IPv4).
+- Added `15.248.200.77/32` (IPv4).
+- Added `15.248.200.78/32` (IPv4).
+- Added `15.248.200.79/32` (IPv4).
+- Added `15.248.200.80/32` (IPv4).
+- Added `15.248.200.81/32` (IPv4).
+- Added `15.248.200.82/32` (IPv4).
+- Added `15.248.200.83/32` (IPv4).
+- Added `16.27.202.0/23` (IPv4).
+- Added `51.72.48.0/22` (IPv4).
+- Added `51.72.52.0/22` (IPv4).
+- Removed `1.178.86.0/24` (IPv4).
+- Removed `107.176.0.0/15` (IPv4).
+- Added `2606:7b40:1a46:4340::/60` (IPv6).
+
 ## 2026-12-10
 
 ### 18:04:41Z

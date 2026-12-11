@@ -3,12 +3,12 @@
   "categories": {},
   "display_name": "OpenAI",
   "documentation_url": "https://platform.openai.com/docs/bots",
-  "first_observed_at": "2026-12-04T04:13:12+00:00",
-  "generated_at": "2026-12-04T04:13:12+00:00",
-  "normalized_data_sha256": "ecb7fac51500af22e06a68d8be97ec9352bf311465d4addb948c0f00e42320a6",
+  "first_observed_at": "2026-12-11T19:28:59+00:00",
+  "generated_at": "2026-12-11T19:28:59+00:00",
+  "normalized_data_sha256": "e3f064746f149dd98201338d1ca17e4c5390c6019313c6413155fbc37b52750a",
   "provider": {
     "counts": {
-      "ipv4": 419,
+      "ipv4": 417,
       "ipv6": 0
     },
     "ipv4": [
@@ -27,7 +27,6 @@
       "4.201.52.48/28",
       "4.201.58.144/28",
       "4.201.67.32/28",
-      "4.201.67.144/28",
       "4.201.102.32/28",
       "4.201.102.48/28",
       "4.201.102.96/28",
@@ -145,7 +144,6 @@
       "20.192.5.176/28",
       "20.194.1.0/28",
       "20.195.206.224/28",
-      "20.195.206.240/28",
       "20.196.92.176/28",
       "20.196.213.160/28",
       "20.197.251.144/28",
@@ -444,7 +442,7 @@
   },
   "provider_id": "openai.com",
   "schema_version": "v1",
-  "source_body_sha256": "acb72a33fcfc9874b0a8e30b0910d181b5d1e7dc109dff85eebd19f07ffb1c77",
+  "source_body_sha256": "99fd031587114253d32143fc763e77271853cedc3f975d1f5d89820ffe2e7729",
   "source_urls": [
     "https://openai.com/gptbot.json",
     "https://openai.com/searchbot.json",
