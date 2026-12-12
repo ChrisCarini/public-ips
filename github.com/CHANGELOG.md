@@ -1,5 +1,37 @@
 # Changelog - github.com
 
+## 2026-12-12
+
+### 18:06:36Z
+
+- Added `100.48.26.188/32` to `actions_macos` (IPv4).
+- Added `13.105.49.0/28` to `actions_macos` (IPv4).
+- Added `13.105.49.116/30` to `actions_macos` (IPv4).
+- Added `13.105.49.120/30` to `actions_macos` (IPv4).
+- Added `13.105.49.124/31` to `actions_macos` (IPv4).
+- Added `13.105.49.128/28` to `actions_macos` (IPv4).
+- Added `13.105.49.144/29` to `actions_macos` (IPv4).
+- Added `13.105.49.16/29` to `actions_macos` (IPv4).
+- Added `13.105.49.184/29` to `actions_macos` (IPv4).
+- Added `13.105.49.192/26` to `actions_macos` (IPv4).
+- Added `3.218.4.48/32` to `actions_macos` (IPv4).
+- Added `32.200.197.244/32` to `actions_macos` (IPv4).
+- Added `44.198.14.121/32` to `actions_macos` (IPv4).
+- Added `50.19.194.180/32` to `actions_macos` (IPv4).
+- Added `52.202.230.96/32` to `actions_macos` (IPv4).
+- Added `52.7.165.50/32` to `actions_macos` (IPv4).
+- Added `52.73.3.220/32` to `actions_macos` (IPv4).
+- Removed `13.105.49.0/24` from `actions_macos` (IPv4).
+- Added `100.48.26.188/32` (IPv4).
+- Added `3.218.4.48/32` (IPv4).
+- Added `32.200.197.244/32` (IPv4).
+- Added `44.198.14.121/32` (IPv4).
+- Added `50.19.194.180/32` (IPv4).
+- Added `52.202.230.96/32` (IPv4).
+- Added `52.7.165.50/32` (IPv4).
+- Added `52.73.3.220/32` (IPv4).
+- Removed `13.105.49.0/24` (IPv4).
+
 ## 2026-12-11
 
 ### 19:28:59Z

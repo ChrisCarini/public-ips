@@ -3,12 +3,12 @@
   "categories": {},
   "display_name": "DigitalOcean",
   "documentation_url": "https://docs.digitalocean.com/platform/",
-  "first_observed_at": "2026-12-01T20:59:00+00:00",
-  "generated_at": "2026-12-01T20:59:00+00:00",
-  "normalized_data_sha256": "91c7d3dc55bd17792322b1836efb305ef63d38ab63edd70bec32ea053dd14050",
+  "first_observed_at": "2026-12-12T18:06:36+00:00",
+  "generated_at": "2026-12-12T18:06:36+00:00",
+  "normalized_data_sha256": "ab242eb5ab38faa242103d65ea8e9ab393a20a6cb81e7d8e93418a3657bbe996",
   "provider": {
     "counts": {
-      "ipv4": 1096,
+      "ipv4": 1097,
       "ipv6": 149
     },
     "ipv4": [
@@ -839,6 +839,7 @@
       "168.144.192.0/22",
       "168.144.196.0/23",
       "168.144.198.0/23",
+      "168.144.200.0/22",
       "168.144.208.0/20",
       "168.144.228.0/22",
       "168.144.232.0/21",
@@ -1271,7 +1272,7 @@
   },
   "provider_id": "digitalocean.com",
   "schema_version": "v1",
-  "source_body_sha256": "9982fbd4dc13f9344939cb69c3c1398c99c9b6dc73927dc273400d89a7816a19",
+  "source_body_sha256": "37206a763e30f1fe1d7357e64b0a4362dc4a778fb28d44c028a7d8b08ecd8794",
   "source_urls": [
     "https://www.digitalocean.com/geo/google.csv"
   ],

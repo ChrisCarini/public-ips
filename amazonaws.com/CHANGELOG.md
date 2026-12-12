@@ -1,5 +1,14 @@
 # Changelog - amazonaws.com
 
+## 2026-12-12
+
+### 18:06:36Z
+
+- Added `1.178.86.0/24` to `amazon` (IPv4).
+- Added `1.178.86.0/24` to `ec2` (IPv4).
+- Added `56.244.0.0/16` to `ec2` (IPv4).
+- Added `1.178.86.0/24` (IPv4).
+
 ## 2026-12-11
 
 ### 19:28:59Z
