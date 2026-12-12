@@ -1,5 +1,42 @@
 # Changelog
 
+## 2026-12-12
+
+### 18:06:36Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `56.244.0.0/16` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` (IPv4).
+- [digitalocean.com](./digitalocean.com/CHANGELOG.md): Added `168.144.200.0/22` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `100.48.26.188/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.0/28` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.116/30` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.120/30` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.124/31` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.128/28` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.144/29` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.16/29` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.184/29` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `13.105.49.192/26` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `3.218.4.48/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `32.200.197.244/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `44.198.14.121/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `50.19.194.180/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `52.202.230.96/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `52.7.165.50/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `52.73.3.220/32` to `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Removed `13.105.49.0/24` from `actions_macos` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `100.48.26.188/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `3.218.4.48/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `32.200.197.244/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `44.198.14.121/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `50.19.194.180/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `52.202.230.96/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `52.7.165.50/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `52.73.3.220/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Removed `13.105.49.0/24` (IPv4).
+
 ## 2026-12-11
 
 ### 19:28:59Z
