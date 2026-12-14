@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-12-14
+
+### 19:08:04Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.4/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.5/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.4/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.5/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.139/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.140/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.141/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.142/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.83/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.92/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.93/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.140.94/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.11/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.20/32` (IPv4).
+
 ## 2026-12-12
 
 ### 18:06:36Z
