@@ -1,5 +1,13 @@
 # Changelog - atlassian.com
 
+## 2026-12-15
+
+### 23:00:14Z
+
+- Added `2401:1d80:321c:3::/64` to `github-for-jira` (IPv6).
+- Added `2401:1d80:321c:4::/64` to `github-for-jira` (IPv6).
+- Added `2401:1d80:321c:5::/64` to `github-for-jira` (IPv6).
+
 ## 2026-11-02
 
 ### 11:00:05Z

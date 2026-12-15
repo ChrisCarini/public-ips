@@ -402,14 +402,18 @@
     "github-for-jira": {
       "counts": {
         "ipv4": 3,
-        "ipv6": 0
+        "ipv6": 3
       },
       "ipv4": [
         "104.192.136.0/21",
         "104.192.142.0/24",
         "104.192.142.240/28"
       ],
-      "ipv6": [],
+      "ipv6": [
+        "2401:1d80:321c:3::/64",
+        "2401:1d80:321c:4::/64",
+        "2401:1d80:321c:5::/64"
+      ],
       "paths": {
         "all": "github-for-jira/all.txt",
         "collapsed_all": "github-for-jira/collapsed-all.txt",
@@ -1072,9 +1076,9 @@
   },
   "display_name": "Atlassian",
   "documentation_url": "https://support.atlassian.com/organization-administration/docs/ip-addresses-and-domains-for-atlassian-cloud-products/",
-  "first_observed_at": "2026-11-02T11:00:05+00:00",
-  "generated_at": "2026-11-02T11:00:05+00:00",
-  "normalized_data_sha256": "4c2195f1732b471e1ca4298f1acd20ec728d8a484ab211b45bef52d3715b7ff2",
+  "first_observed_at": "2026-12-15T23:00:14+00:00",
+  "generated_at": "2026-12-15T23:00:14+00:00",
+  "normalized_data_sha256": "08851c618a0bed283b173d418ff5d71e61fbefd528e0c871c5862e063d355305",
   "provider": {
     "counts": {
       "ipv4": 115,
@@ -1270,7 +1274,7 @@
   },
   "provider_id": "atlassian.com",
   "schema_version": "v1",
-  "source_body_sha256": "909bad02879ca09f641fcf5b699a4975eb184f96bd9132ba3e695e580c0fabd4",
+  "source_body_sha256": "7d220bc427d2e6b5ab920ecca0af8389c55b06997a2c7379292a9a090a2eca59",
   "source_urls": [
     "https://ip-ranges.atlassian.com/"
   ],
