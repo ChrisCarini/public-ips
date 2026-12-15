@@ -1,5 +1,37 @@
 # Changelog - amazonaws.com
 
+## 2026-12-15
+
+### 23:00:14Z
+
+- Added `1.178.86.0/24` to `amazon` (IPv4).
+- Added `16.15.136.0/22` to `amazon` (IPv4).
+- Added `16.15.140.0/22` to `amazon` (IPv4).
+- Added `16.15.144.0/22` to `amazon` (IPv4).
+- Added `3.33.3.0/24` to `amazon` (IPv4).
+- Added `51.72.108.0/23` to `amazon` (IPv4).
+- Added `56.10.210.0/23` to `amazon` (IPv4).
+- Added `69.107.13.192/29` to `amazon` (IPv4).
+- Added `69.107.13.200/29` to `amazon` (IPv4).
+- Added `2600:1f01:4954::/47` to `amazon` (IPv6).
+- Added `1.178.86.0/24` to `ec2` (IPv4).
+- Added `16.15.136.0/22` to `ec2` (IPv4).
+- Added `16.15.140.0/22` to `ec2` (IPv4).
+- Added `16.15.144.0/22` to `ec2` (IPv4).
+- Added `16.15.136.0/22` to `s3` (IPv4).
+- Added `16.15.140.0/22` to `s3` (IPv4).
+- Added `16.15.144.0/22` to `s3` (IPv4).
+- Added `1.178.86.0/24` (IPv4).
+- Added `16.15.136.0/22` (IPv4).
+- Added `16.15.140.0/22` (IPv4).
+- Added `16.15.144.0/22` (IPv4).
+- Added `3.33.3.0/24` (IPv4).
+- Added `51.72.108.0/23` (IPv4).
+- Added `56.10.210.0/23` (IPv4).
+- Added `69.107.13.192/29` (IPv4).
+- Added `69.107.13.200/29` (IPv4).
+- Added `2600:1f01:4954::/47` (IPv6).
+
 ## 2026-12-14
 
 ### 19:08:04Z

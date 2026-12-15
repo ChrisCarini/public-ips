@@ -1,5 +1,22 @@
 # Changelog - cloud.google.com
 
+## 2026-12-15
+
+### 23:00:14Z
+
+- Added `34.183.178.0/24` to `google_cloud` (IPv4).
+- Added `34.183.184.0/21` to `google_cloud` (IPv4).
+- Added `34.183.192.0/20` to `google_cloud` (IPv4).
+- Added `34.184.177.0/24` to `google_cloud` (IPv4).
+- Added `34.184.184.0/21` to `google_cloud` (IPv4).
+- Added `34.184.192.0/20` to `google_cloud` (IPv4).
+- Added `34.183.178.0/24` (IPv4).
+- Added `34.183.184.0/21` (IPv4).
+- Added `34.183.192.0/20` (IPv4).
+- Added `34.184.177.0/24` (IPv4).
+- Added `34.184.184.0/21` (IPv4).
+- Added `34.184.192.0/20` (IPv4).
+
 ## 2026-12-09
 
 ### 16:38:02Z
