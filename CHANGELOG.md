@@ -1,5 +1,45 @@
 # Changelog
 
+## 2026-12-17
+
+### 09:45:15Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.6/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.7/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.8/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.9/32` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2a05:d024:1000::/36` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` from `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2a05:d024:1000::/36` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.6/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.7/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.8/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.192.9/32` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `1.178.86.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2a05:d024:1000::/36` (IPv6).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.1.32/28` to `github_enterprise_importer` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `40.78.161.32/28` to `github_enterprise_importer` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.234.105.0/28` to `github_enterprise_importer` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.234.106.48/28` to `github_enterprise_importer` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.234.98.160/28` to `github_enterprise_importer` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.234.98.176/28` to `github_enterprise_importer` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `172.170.1.32/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `40.78.161.32/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `9.234.105.0/28` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `15.135.108.138/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `18.203.209.203/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `3.24.30.165/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `32.190.39.124/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `32.237.10.201/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `34.212.240.212/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `35.168.245.79/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `44.196.222.84/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `52.17.103.204/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `52.214.90.148/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `54.213.45.191/32` (IPv4).
+- [pingdom.com](./pingdom.com/CHANGELOG.md): Added `98.90.34.157/32` (IPv4).
+
 ## 2026-12-16
 
 ### 14:19:26Z
