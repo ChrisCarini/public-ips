@@ -1,5 +1,19 @@
 # Changelog - github.com
 
+## 2026-12-17
+
+### 09:45:15Z
+
+- Added `172.170.1.32/28` to `github_enterprise_importer` (IPv4).
+- Added `40.78.161.32/28` to `github_enterprise_importer` (IPv4).
+- Added `9.234.105.0/28` to `github_enterprise_importer` (IPv4).
+- Added `9.234.106.48/28` to `github_enterprise_importer` (IPv4).
+- Added `9.234.98.160/28` to `github_enterprise_importer` (IPv4).
+- Added `9.234.98.176/28` to `github_enterprise_importer` (IPv4).
+- Added `172.170.1.32/28` (IPv4).
+- Added `40.78.161.32/28` (IPv4).
+- Added `9.234.105.0/28` (IPv4).
+
 ## 2026-12-15
 
 ### 23:00:14Z
