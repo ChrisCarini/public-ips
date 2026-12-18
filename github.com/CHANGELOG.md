@@ -1,5 +1,20 @@
 # Changelog - github.com
 
+## 2026-12-18
+
+### 09:32:01Z
+
+- Added `134.33.86.160/28` to `copilot` (IPv4).
+- Added `4.149.56.144/28` to `copilot` (IPv4).
+- Added `134.33.86.160/28` to `git` (IPv4).
+- Added `4.149.56.144/28` to `git` (IPv4).
+- Added `134.33.86.160/28` to `shared_ingress` (IPv4).
+- Added `4.149.56.144/28` to `shared_ingress` (IPv4).
+- Added `134.33.86.160/28` to `web` (IPv4).
+- Added `4.149.56.144/28` to `web` (IPv4).
+- Added `134.33.86.160/28` (IPv4).
+- Added `4.149.56.144/28` (IPv4).
+
 ## 2026-12-17
 
 ### 09:45:15Z
