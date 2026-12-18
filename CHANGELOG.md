@@ -1,5 +1,46 @@
 # Changelog
 
+## 2026-12-18
+
+### 09:32:01Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.18.246.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `32.203.36.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `56.70.108.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `64.27.10.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `64.27.3.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `83.161.62.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `103.14.4.0/23` from `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `64.27.10.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `64.27.3.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `103.14.4.0/23` from `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.18.246.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `32.203.36.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `56.70.108.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `64.27.10.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `64.27.3.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `83.161.62.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Removed `103.14.4.0/23` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.128/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.136/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.137/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.21/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.22/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.141.75/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.142.18/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.142.19/32` (IPv4).
+- [apple.com](./apple.com/CHANGELOG.md): Added `104.28.142.20/32` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.33.86.160/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.149.56.144/28` to `copilot` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.33.86.160/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.149.56.144/28` to `git` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.33.86.160/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.149.56.144/28` to `shared_ingress` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.33.86.160/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.149.56.144/28` to `web` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `134.33.86.160/28` (IPv4).
+- [github.com](./github.com/CHANGELOG.md): Added `4.149.56.144/28` (IPv4).
+
 ## 2026-12-17
 
 ### 09:45:15Z
