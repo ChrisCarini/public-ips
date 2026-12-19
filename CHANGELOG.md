@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-19
+
+### 09:09:52Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.167.28/31` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.4.204.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.151.0.0/18` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2001:3fc1:6000::/36` to `amazon` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.151.0.0/18` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2001:3fc1:6000::/36` to `ec2` (IPv6).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `15.248.167.28/31` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `16.4.204.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `51.151.0.0/18` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `2001:3fc1:6000::/36` (IPv6).
+- [linode.com](./linode.com/CHANGELOG.md): Added `2600:3c0f:61::/48` (IPv6).
+- [linode.com](./linode.com/CHANGELOG.md): Added `2600:3c21::/32` (IPv6).
+
 ## 2026-12-18
 
 ### 09:32:01Z
