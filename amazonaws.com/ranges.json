@@ -3,7 +3,7 @@
   "categories": {
     "amazon": {
       "counts": {
-        "ipv4": 6189,
+        "ipv4": 6190,
         "ipv6": 3303
       },
       "ipv4": [
@@ -2606,6 +2606,7 @@
         "43.210.0.0/15",
         "43.210.10.0/23",
         "43.210.12.0/23",
+        "43.211.168.0/23",
         "43.212.0.0/15",
         "43.212.62.0/23",
         "43.212.65.0/24",
@@ -18468,12 +18469,12 @@
   },
   "display_name": "Amazon AWS",
   "documentation_url": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html",
-  "first_observed_at": "2026-12-20T09:19:00+00:00",
-  "generated_at": "2026-12-20T09:19:00+00:00",
-  "normalized_data_sha256": "3b1d32beda2e1d30558a5640dcbd9e5b1e1821d10f25cb5f23695976c7ab6d66",
+  "first_observed_at": "2026-12-21T10:29:46+00:00",
+  "generated_at": "2026-12-21T10:29:46+00:00",
+  "normalized_data_sha256": "35ae441bae4a4a25f1406e8d456fb6e4e37b0c86a73639805f7b1b72625d5f42",
   "provider": {
     "counts": {
-      "ipv4": 8071,
+      "ipv4": 8072,
       "ipv6": 3551
     },
     "ipv4": [
@@ -22479,6 +22480,7 @@
       "43.210.12.0/23",
       "43.210.244.128/25",
       "43.211.44.0/22",
+      "43.211.168.0/23",
       "43.212.0.0/15",
       "43.212.16.0/24",
       "43.212.62.0/23",
@@ -30113,7 +30115,7 @@
   },
   "provider_id": "amazonaws.com",
   "schema_version": "v1",
-  "source_body_sha256": "02bd29b26cf3ded91641131acd99147fd9417e7ff067c0c426817e35e7c0ebaf",
+  "source_body_sha256": "49d2b23a3d56acb2eba3490539f453c70ff8fe4243c6a3189d48f374599add60",
   "source_urls": [
     "https://ip-ranges.amazonaws.com/ip-ranges.json"
   ],
