@@ -1,5 +1,20 @@
 # Changelog - amazonaws.com
 
+## 2026-12-24
+
+### 10:17:46Z
+
+- Added `103.14.4.0/24` to `amazon` (IPv4).
+- Added `103.14.5.0/24` to `amazon` (IPv4).
+- Added `32.203.38.0/23` to `efs` (IPv4).
+- Added `32.203.40.0/23` to `efs` (IPv4).
+- Added `103.14.4.0/24` to `globalaccelerator` (IPv4).
+- Added `103.14.5.0/24` to `globalaccelerator` (IPv4).
+- Added `103.14.4.0/24` (IPv4).
+- Added `103.14.5.0/24` (IPv4).
+- Added `32.203.38.0/23` (IPv4).
+- Added `32.203.40.0/23` (IPv4).
+
 ## 2026-12-22
 
 ### 10:08:50Z
