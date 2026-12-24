@@ -1,5 +1,456 @@
 # Changelog
 
+## 2026-12-24
+
+### 10:17:46Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.4.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.5.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `32.203.38.0/23` to `efs` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `32.203.40.0/23` to `efs` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.4.0/24` to `globalaccelerator` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.5.0/24` to `globalaccelerator` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.4.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `103.14.5.0/24` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `32.203.38.0/23` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `32.203.40.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.230.0/23` to `azurecloud` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.232.0/21` to `azurecloud` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:4f::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:50::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:51::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:52::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:53::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:54::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:55::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:56::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:57::/56` to `azurecloud` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.232.0/24` to `azurecloud.australiacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:51::/56` to `azurecloud.australiacentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.233.0/24` to `azurecloud.australiacentral2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:52::/56` to `azurecloud.australiacentral2` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.179.80/29` to `azurecloud.australiaeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.179.88/31` to `azurecloud.australiaeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.179.80/30` from `azurecloud.australiaeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.235.0/24` to `azurecloud.austriaeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `74.148.0.0/16` to `azurecloud.austriaeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `74.148.0.0/17` from `azurecloud.austriaeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:54::/56` to `azurecloud.austriaeast` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.230.0/24` to `azurecloud.belgiumcentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `74.152.0.0/16` to `azurecloud.belgiumcentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `74.152.0.0/17` from `azurecloud.belgiumcentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:4f::/56` to `azurecloud.belgiumcentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.186.128/27` to `azurecloud.canadacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.186.160/31` to `azurecloud.canadacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.173.0.0/17` to `azurecloud.canadacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.186.128/29` from `azurecloud.canadacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.186.136/30` from `azurecloud.canadacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.186.140/31` from `azurecloud.canadacentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.46.0/28` to `azurecloud.centralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.46.16/29` to `azurecloud.centralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.149.0.0/17` to `azurecloud.centralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.46.0/29` from `azurecloud.centralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.46.8/30` from `azurecloud.centralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:9:900::/59` to `azurecloud.centralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:9:920::/63` to `azurecloud.centralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:9:900::/60` from `azurecloud.centralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:9:910::/61` from `azurecloud.centralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:9:918::/62` from `azurecloud.centralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.239.0/24` to `azurecloud.centraluseuap` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:57::/56` to `azurecloud.centraluseuap` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.140.0.0/17` to `azurecloud.chilec` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.234.0/24` to `azurecloud.denmarkeast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.0/25` to `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.128/28` to `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.144/29` to `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.152/30` to `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.156/31` to `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.164.0.0/17` to `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.0/27` from `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.32/28` from `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.48/29` from `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.56/30` from `azurecloud.eastus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.157.128.0/17` to `azurecloud.eastus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.238.0/24` to `azurecloud.eastus2euap` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.124.0/23` to `azurecloud.eastus2euap` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:56::/56` to `azurecloud.eastus2euap` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.27.128/26` to `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.27.192/27` to `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.27.224/29` to `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.128/27` from `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.160/28` from `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.176/29` from `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.184/31` from `azurecloud.eastus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:101a:1c0::/59` to `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:101a:1e0::/60` to `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:101a:1f0::/64` to `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:53::/56` to `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:101a:1c0::/60` from `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:101a:1d0::/61` from `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:101a:1d8::/63` from `azurecloud.eastus3` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.61.192/30` to `azurecloud.germanywc` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.61.196/31` to `azurecloud.germanywc` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.136.0/23` to `azurecloud.germanywc` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.167.0.0/17` to `azurecloud.germanywc` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.61.192/31` from `azurecloud.germanywc` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.231.0/24` to `azurecloud.indiasouthcentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:50::/56` to `azurecloud.indiasouthcentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.236.0/24` to `azurecloud.israelcentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.133.0.0/16` to `azurecloud.italynorth` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.135.120/30` to `azurecloud.italynorth` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `172.133.0.0/17` from `azurecloud.italynorth` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.135.120/31` from `azurecloud.italynorth` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:100b:1b4::/63` to `azurecloud.italynorth` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:100b:1b4::/64` from `azurecloud.italynorth` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.143.0.0/17` to `azurecloud.japaneast` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.170.64/29` to `azurecloud.malaysiawest` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.170.72/30` to `azurecloud.malaysiawest` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.170.64/30` from `azurecloud.malaysiawest` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.170.68/31` from `azurecloud.malaysiawest` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:100d:118::/62` to `azurecloud.malaysiawest` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:100d:11c::/63` to `azurecloud.malaysiawest` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:100d:118::/63` from `azurecloud.malaysiawest` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:100d:11a::/64` from `azurecloud.malaysiawest` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.214.0/24` to `azurecloud.northcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.164.128.0/17` to `azurecloud.northcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.156/32` to `azurecloud.northeurope` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.159/32` to `azurecloud.northeurope` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.77.0/25` to `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.77.128/28` to `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.77.144/29` to `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.149.128.0/17` to `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.0/26` from `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.104/30` from `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.64/27` from `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.96/29` from `azurecloud.southcentralus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6a0::/60` to `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6b0::/61` to `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6b8::/62` to `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6bc::/64` to `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:804:6a0::/62` from `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:804:6a4::/63` from `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:804:6a6::/64` from `azurecloud.southcentralus` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.215.0/24` to `azurecloud.southeastus5` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.22.120/30` to `azurecloud.southeastus5` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.130.0/23` to `azurecloud.southeastus5` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.132.0/23` to `azurecloud.southeastus5` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1019:130::/62` to `azurecloud.southeastus5` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1019:134::/64` to `azurecloud.southeastus5` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:1019:130::/63` from `azurecloud.southeastus5` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:1019:132::/64` from `azurecloud.southeastus5` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.146.0/24` to `azurecloud.spaincentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.147.0/30` to `azurecloud.spaincentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.0/25` from `azurecloud.spaincentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.128/26` from `azurecloud.spaincentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.192/28` from `azurecloud.spaincentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.208/31` from `azurecloud.spaincentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1008:160::/60` to `azurecloud.spaincentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1008:170::/61` to `azurecloud.spaincentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1008:178::/63` to `azurecloud.spaincentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:1008:160::/64` from `azurecloud.spaincentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.237.0/24` to `azurecloud.swedencentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.188.192/29` to `azurecloud.swedencentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.166.0.0/17` to `azurecloud.swedencentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.188.192/30` from `azurecloud.swedencentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.188.196/31` from `azurecloud.swedencentral` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:55::/56` to `azurecloud.swedencentral` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.41.100/31` to `azurecloud.uksouth` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.157/32` to `azurecloud.westeurope` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.160/32` to `azurecloud.westeurope` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.158/32` to `azurecloud.westus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.161/32` to `azurecloud.westus` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.176.0/25` to `azurecloud.westus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.176.128/31` to `azurecloud.westus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.126.0/23` to `azurecloud.westus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.176.0/27` from `azurecloud.westus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.176.32/30` from `azurecloud.westus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.176.36/31` from `azurecloud.westus2` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.90.0/24` to `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.131.0/25` to `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.131.128/26` to `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.131.192/30` to `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.128.0/23` to `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.157.0.0/17` to `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.0/26` from `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.112/29` from `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.120/30` from `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.124/31` from `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.64/27` from `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.96/28` from `azurecloud.westus3` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.129.202.160/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.151.132.128/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.151.132.160/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.176.17.40/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.176.17.64/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `4.208.161.200/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.145.176/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.146.152/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.146.192/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.146.64/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.20.40/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.66.32/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.115.72/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.115.96/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.118.64/27` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.118.8/29` to `azuresecuritycenter` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.214.0/24` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.215.0/24` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.124.0/23` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.126.0/23` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.128.0/23` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.130.0/23` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.132.0/23` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.136.0/23` to `azurestorage` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `74.151.101.0/26` to `powerbi` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.214.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.215.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `145.190.90.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.129.202.160/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.133.0.0/16` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.151.132.128/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.151.132.160/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.176.17.40/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `172.176.17.64/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `4.208.161.200/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.135.120/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.146.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.147.0/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.170.64/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.170.72/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.179.80/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.179.88/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.186.128/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.120.186.160/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.156/32` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.157/32` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.158/32` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.159/32` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.160/32` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `40.81.97.161/32` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.230.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.230.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.231.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.232.0/21` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.232.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.233.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.234.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.235.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.236.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.237.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.238.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `52.123.239.0/24` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.0/25` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.128/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.144/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.152/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.104.156/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.131.0/25` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.131.128/26` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.131.192/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.176.0/25` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.176.128/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.188.192/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.22.120/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.27.128/26` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.27.192/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.27.224/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.41.100/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.46.0/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.46.16/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.61.192/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.61.196/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.77.0/25` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.77.128/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.157.77.144/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.124.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.126.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.128.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.130.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.132.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `57.163.136.0/23` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.145.176/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.146.152/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.146.192/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.146.64/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.20.40/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `72.145.66.32/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `74.148.0.0/16` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `74.151.101.0/26` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `74.152.0.0/16` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.115.72/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.115.96/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.118.64/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.132.118.8/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.140.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.143.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.149.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.149.128.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.157.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.157.128.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.164.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.164.128.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.166.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.167.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `9.173.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `172.133.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.135.120/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.0/25` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.128/26` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.192/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.146.208/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.170.64/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.170.68/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.179.80/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.186.128/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.186.136/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `40.120.186.140/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.0/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.32/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.48/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.104.56/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.0/26` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.112/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.120/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.124/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.64/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.131.96/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.176.0/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.176.32/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.176.36/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.188.192/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.188.196/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.128/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.160/28` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.176/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.27.184/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.46.0/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.46.8/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.61.192/31` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.0/26` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.104/30` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.64/27` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `57.157.77.96/29` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `74.148.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `74.152.0.0/17` (IPv4).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6a0::/60` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6b0::/61` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6b8::/62` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:804:6bc::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:9:900::/59` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1030:9:920::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1008:160::/60` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1008:170::/61` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1008:178::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:100b:1b4::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:100d:118::/62` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:100d:11c::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1019:130::/62` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:1019:134::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:101a:1c0::/59` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:101a:1e0::/60` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1061:101a:1f0::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:4f::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:50::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:51::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:52::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:53::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:54::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:55::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:56::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Added `2603:1063:57::/56` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:804:6a0::/62` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:804:6a4::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:804:6a6::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:9:900::/60` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:9:910::/61` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1030:9:918::/62` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:1008:160::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:100b:1b4::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:100d:118::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:100d:11a::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:1019:130::/63` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:1019:132::/64` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:101a:1c0::/60` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:101a:1d0::/61` (IPv6).
+- [azure.microsoft.com](./azure.microsoft.com/CHANGELOG.md): Removed `2603:1061:101a:1d8::/63` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `128.89.0.0/16` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `129.148.165.0/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `129.203.0.0/17` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `129.38.128.0/19` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `134.70.52.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.128.0/19` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.160.0/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.160.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.161.192/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.162.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.164.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.172.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `137.23.176.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.160.0/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.160.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.161.192/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.162.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.164.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.168.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.172.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `149.118.178.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.100.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.104.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.108.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.112.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.64.0/19` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.96.0/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.96.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.97.192/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `157.137.98.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.128.0/19` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.160.0/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.160.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.161.192/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.162.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.164.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.168.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.172.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `168.110.176.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `170.198.0.0/16` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `178.110.64.0/18` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `40.203.128.0/17` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `51.170.150.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `51.170.192.0/18` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.12.16.0/20` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.12.32.0/19` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.12.8.0/21` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.224.0/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.224.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.225.192/26` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.226.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.228.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.232.0/22` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.240.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.242.128/25` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.248.0/21` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `84.8.80.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `92.4.208.0/20` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `92.7.32.0/19` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `92.7.64.0/18` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Removed `140.204.84.0/23` (IPv4).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:2c00::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:3200::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:3a00::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:4100::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:ac00::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:b200::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:ba00::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c002:c100::/40` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c019::/36` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c019:c000::/36` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c01a:c000::/36` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c01b:a000::/36` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c02c:4000::/35` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c02d:c000::/35` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c02f:c000::/35` (IPv6).
+- [oracle.com](./oracle.com/CHANGELOG.md): Added `2603:c031:8000::/35` (IPv6).
+
 ## 2026-12-22
 
 ### 10:08:50Z
