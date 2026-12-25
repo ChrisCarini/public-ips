@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-25
+
+### 10:26:58Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `83.161.70.0/23` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `83.161.70.0/23` (IPv4).
+
 ## 2026-12-24
 
 ### 10:17:46Z
