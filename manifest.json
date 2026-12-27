@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T10:26:58+00:00",
+  "generated_at": "2026-12-27T10:13:50+00:00",
   "providers": {
     "amazonaws.com": {
       "attribution": "AWS IP address ranges JSON",
       "categories": {
         "amazon": {
           "counts": {
-            "ipv4": 6194,
+            "ipv4": 6193,
             "ipv6": 3303
           },
           "ipv4": [
@@ -38,7 +38,6 @@
             "1.178.64.0/24",
             "1.178.65.0/24",
             "1.178.72.0/21",
-            "1.178.86.0/24",
             "1.178.88.0/24",
             "1.178.89.0/24",
             "1.178.90.0/24",
@@ -10774,7 +10773,7 @@
         },
         "ec2": {
           "counts": {
-            "ipv4": 1923,
+            "ipv4": 1922,
             "ipv6": 2601
           },
           "ipv4": [
@@ -10805,7 +10804,6 @@
             "1.178.31.0/24",
             "1.178.64.0/24",
             "1.178.65.0/24",
-            "1.178.86.0/24",
             "1.178.88.0/24",
             "1.178.89.0/24",
             "1.178.90.0/24",
@@ -18481,12 +18479,12 @@
       },
       "display_name": "Amazon AWS",
       "documentation_url": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html",
-      "first_observed_at": "2026-12-25T10:26:58+00:00",
-      "generated_at": "2026-12-25T10:26:58+00:00",
-      "normalized_data_sha256": "a6b1f1727e290834c3f1169f6cfd79a58fe1da463110331610ea5dc9fe4776da",
+      "first_observed_at": "2026-12-27T10:13:50+00:00",
+      "generated_at": "2026-12-27T10:13:50+00:00",
+      "normalized_data_sha256": "1366f05577af87787cae658ecbc85b1b591843bb9248fa5dbd566b1446ac18ff",
       "provider": {
         "counts": {
-          "ipv4": 8078,
+          "ipv4": 8077,
           "ipv6": 3551
         },
         "ipv4": [
@@ -18518,7 +18516,6 @@
           "1.178.64.0/24",
           "1.178.65.0/24",
           "1.178.72.0/21",
-          "1.178.86.0/24",
           "1.178.88.0/24",
           "1.178.89.0/24",
           "1.178.90.0/24",
@@ -30133,7 +30130,7 @@
       },
       "provider_id": "amazonaws.com",
       "schema_version": "v1",
-      "source_body_sha256": "f44189a89e9c7ebb178b65ea9b9b542acbb1fb218575949e01149b690e30ac61",
+      "source_body_sha256": "51fcc0168ef4c8e25323d429f9d501de502a493da8f7ac3e471bcc86edde2097",
       "source_urls": [
         "https://ip-ranges.amazonaws.com/ip-ranges.json"
       ],

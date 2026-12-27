@@ -1,5 +1,13 @@
 # Changelog - amazonaws.com
 
+## 2026-12-27
+
+### 10:13:50Z
+
+- Removed `1.178.86.0/24` from `amazon` (IPv4).
+- Removed `1.178.86.0/24` from `ec2` (IPv4).
+- Removed `1.178.86.0/24` (IPv4).
+
 ## 2026-12-25
 
 ### 10:26:58Z
