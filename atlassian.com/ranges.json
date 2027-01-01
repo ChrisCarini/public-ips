@@ -247,10 +247,15 @@
     },
     "email": {
       "counts": {
-        "ipv4": 24,
+        "ipv4": 29,
         "ipv6": 0
       },
       "ipv4": [
+        "24.110.111.205/32",
+        "24.110.111.206/31",
+        "24.110.111.208/30",
+        "24.110.111.212/31",
+        "24.110.111.214/32",
         "34.209.119.136/32",
         "34.212.5.76/32",
         "34.213.22.229/32",
@@ -1076,12 +1081,12 @@
   },
   "display_name": "Atlassian",
   "documentation_url": "https://support.atlassian.com/organization-administration/docs/ip-addresses-and-domains-for-atlassian-cloud-products/",
-  "first_observed_at": "2026-12-15T23:00:14+00:00",
-  "generated_at": "2026-12-15T23:00:14+00:00",
-  "normalized_data_sha256": "08851c618a0bed283b173d418ff5d71e61fbefd528e0c871c5862e063d355305",
+  "first_observed_at": "2027-01-01T11:00:15+00:00",
+  "generated_at": "2027-01-01T11:00:15+00:00",
+  "normalized_data_sha256": "18d953a8e3a17d654ddfd526a7373edc668bd5252431c3005dfa9097ca633022",
   "provider": {
     "counts": {
-      "ipv4": 115,
+      "ipv4": 120,
       "ipv6": 60
     },
     "ipv4": [
@@ -1107,6 +1112,11 @@
       "18.246.31.224/28",
       "18.246.188.0/25",
       "18.246.188.32/28",
+      "24.110.111.205/32",
+      "24.110.111.206/31",
+      "24.110.111.208/30",
+      "24.110.111.212/31",
+      "24.110.111.214/32",
       "34.196.8.197/32",
       "34.199.54.113/32",
       "34.209.119.136/32",
@@ -1274,7 +1284,7 @@
   },
   "provider_id": "atlassian.com",
   "schema_version": "v1",
-  "source_body_sha256": "7d220bc427d2e6b5ab920ecca0af8389c55b06997a2c7379292a9a090a2eca59",
+  "source_body_sha256": "7076a5afd85d67b49298fc1f338b5d45aba1e1b9987d155c8e02e3e7fdc166af",
   "source_urls": [
     "https://ip-ranges.atlassian.com/"
   ],

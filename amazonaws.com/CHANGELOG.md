@@ -1,5 +1,56 @@
 # Changelog - amazonaws.com
 
+## 2027-01-01
+
+### 11:00:15Z
+
+- Added `69.107.13.224/29` to `amazon` (IPv4).
+- Added `69.107.13.232/29` to `amazon` (IPv4).
+- Added `2606:7b40:1a45:c320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a46:4320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a46:8320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a47:4320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a49:320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4c:200::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4c:320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4d:4320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4d:8320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4d:c320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4e:320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4f:320::/60` to `amazon` (IPv6).
+- Added `2606:7b40:1a4f:8320::/60` to `amazon` (IPv6).
+- Added `2606:8140:600::/40` to `amazon` (IPv6).
+- Added `2606:7b40:1a45:c320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a46:4320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a46:8320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a47:4320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a49:320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4c:200::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4c:320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4d:4320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4d:8320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4d:c320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4e:320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4f:320::/60` to `ec2` (IPv6).
+- Added `2606:7b40:1a4f:8320::/60` to `ec2` (IPv6).
+- Added `2606:8140:600::/40` to `ec2` (IPv6).
+- Added `69.107.13.224/29` (IPv4).
+- Added `69.107.13.232/29` (IPv4).
+- Added `2606:7b40:1a45:c320::/60` (IPv6).
+- Added `2606:7b40:1a46:4320::/60` (IPv6).
+- Added `2606:7b40:1a46:8320::/60` (IPv6).
+- Added `2606:7b40:1a47:4320::/60` (IPv6).
+- Added `2606:7b40:1a49:320::/60` (IPv6).
+- Added `2606:7b40:1a4c:200::/60` (IPv6).
+- Added `2606:7b40:1a4c:320::/60` (IPv6).
+- Added `2606:7b40:1a4d:4320::/60` (IPv6).
+- Added `2606:7b40:1a4d:8320::/60` (IPv6).
+- Added `2606:7b40:1a4d:c320::/60` (IPv6).
+- Added `2606:7b40:1a4e:320::/60` (IPv6).
+- Added `2606:7b40:1a4f:320::/60` (IPv6).
+- Added `2606:7b40:1a4f:8320::/60` (IPv6).
+- Added `2606:8140:600::/40` (IPv6).
+
 ## 2026-12-29
 
 ### 10:54:58Z
