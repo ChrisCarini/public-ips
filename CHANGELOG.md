@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-02
+
+### 10:18:41Z
+
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `amazon` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` to `ec2` (IPv4).
+- [amazonaws.com](./amazonaws.com/CHANGELOG.md): Added `1.178.86.0/24` (IPv4).
+
 ## 2027-01-01
 
 ### 11:00:15Z
